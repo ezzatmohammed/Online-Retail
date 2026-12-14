@@ -4,6 +4,15 @@ NumPy==2.3.0
 pandas==3.0.1
 seaborn==0.13.2
 plotly==5.24.1
+matplotlib
 
 # --- Machine Learning ---
 scikit-learn==1.5.2
+xgboost
+
+# --- Forecasting ---
+prophet
+
+# --- Apps & Notebooks ---
+streamlit
+jupyter
